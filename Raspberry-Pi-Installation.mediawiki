@@ -1,12 +1,20 @@
 ==WLAN-Konfiguration==
 Als WLAN-Adapter verwenden wir einen kleinen USB-Stick TP-LINK TL-WN725N. 
-Die benutzte Linux-Version erfährt man mit:
- uname -a
 Wenn der WLAN-Stick gesteckt ist, sollte er nach einem Reboot zu sehen sein:
-pi@wespe:~ $ lsusb
+ pi@wespe:~ $ lsusb
  Bus 001 Device 005: ID 0bda:8179 Realtek Semiconductor Corp. RTL8188EUS 802.11n *Wireless Network Adapter*
  Bus 001 Device 004: ID 0403:6015 Future Technology Devices International, Ltd Bridge(I2C/SPI/UART/FIFO)
  Bus 001 Device 003: ID 0424:ec00 Standard Microsystems Corp. SMSC9512/9514 Fast Ethernet Adapter
  Bus 001 Device 002: ID 0424:9514 Standard Microsystems Corp. SMC9514 Hub
  Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
-Nun laden wir von ''[https://www.raspberrypi.org/forums/viewtopic.php?f=28&t=62371 (Update) Drivers for TL-WN725N V2 - 3.6.11+ -> 4.xx.xx+]'' ein Skript herunter:
+Die benutzte Linux-Version erfährt man mit:
+ uname -a
+Nun laden wir von ''[https://www.raspberrypi.org/forums/viewtopic.php?f=28&t=62371 (Update) Drivers for TL-WN725N V2 - 3.6.11+ -> 4.xx.xx+]'' ein Skript herunter und führen es aus:
+ sudo wget http://downloads.fars-robotics.net/wifi-drivers/install-wifi -O /usr/bin/install-wifi
+ sudo chmod +x /usr/bin/install-wifi
+ sudo install-wifi
+Das Skript erkennt den WLAN-Adapter, gibt verschiedene Meldungen aus und installiert den richtigen Treiber.
+ ...
+ Syncing changes to disk
+ A version of the 8188eu driver is already loaded and running.
+ You will need to reboot to load the new driver, 8188eu.ko.
