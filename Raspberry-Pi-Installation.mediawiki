@@ -18,3 +18,13 @@ Das Skript erkennt den WLAN-Adapter, gibt verschiedene Meldungen aus und install
  Syncing changes to disk
  A version of the 8188eu driver is already loaded and running.
  You will need to reboot to load the new driver, 8188eu.ko.
+
+Nach dem Reboot sehen wir nach, ob das Interface <code>wlan0</code> existiert:
+pi@wespe:/etc/wpa_supplicant $ *ip l*
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP mode DEFAULT group default qlen 1000
+    link/ether b8:27:eb:5e:fc:79 brd ff:ff:ff:ff:ff:ff
+3: wlan0: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN mode DEFAULT group default qlen 1000
+    link/ether d4:6e:0e:14:ad:5d brd ff:ff:ff:ff:ff:ff
+pi@wespe:/etc/wpa_supplicant $
