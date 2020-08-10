@@ -1,0 +1,15 @@
+==Sensor wiki==
+
+Das Umweltprojekt sensor ist eine Sammlung von Programmen und Beschreibungen. 
+Wir messen
+* Energieverbrauch: Strom- und Gaszähler
+* Resourcenverbrauch: Wasser
+* Umweltdaten: Innen-/Außentemperatur, Luftfeuchte
+Die Zielgruppe sind Kirchengemeinden, Privathaushalte und Ferienhäuser/-wohnungen.
+
+===Anleitungen===
+* [[Raspberry-Pi-Installation]]
+* [[Stromverbrauch]]
+
+
+
