@@ -1,4 +1,24 @@
-==WLAN-Konfiguration==
+==Stückliste==
+Wir brauchen:
+# Raspberry Pi Miniboard (Verion 2, 3, 4)
+# SD-Karte, ggf. mit Adapter, je nach Raspi-Modell micro oder mini, mindestens 8 GB; Achtung, der kleine Schreibschutz-Schieber darf nicht auf ''lock'' stehen.
+# Netzteil mit mindestens 2 A (normale Handy-Ladegeräte reichen nicht aus!)
+# Gehäuse (Plexiglas)
+# WLAN-Stick, z.B. TP-Link Nano USB-Adapter TL-WN725N 150 Mbps Wireless N
+Nur für die initiale, manuelle Konfiguration:
+* USB-Tastatur
+* USB-Maus (kabelgebunden)
+* Bildschirm mit HDMI-Anschluss und HDMI-Kabel
+* LAN-Kabel zum Router/Hub des lokalen Netzwerks
+==Erste Schritte==
+# Herunterladen des Installationsprogramms '''[https://downloads.raspberrypi.org/imager/imager_1.4.exe Raspberry Pi Imager for Windows]'''
+# Beschreiben der SD-Karte gemäß Anweisungen des Programms.
+# SD-Karte in das Miniboard einstecken und Netzteil, HDMI, LAN, Maus und Tastatur anschließen.
+# Auf dem Bildschirm erscheint schnell die Himbeere, und nach einer ganzen Weile öffnet sich die grafische Oberfläche.
+# Die Fragen des Programms für die ersten Schritte beantworten: Land Germany (für deutsche Tastatur), Passwort des Benutzers <code>pi</code> usw. Dieses Programm kann man im Terminalfenster auch nachträglich mit <code>sudo piwiz</code> starten.
+# Software überprüfen und (über das LAN vom Internet) nachinstallieren lassen. Das dauert ~30 Minuten. Wenn ein schwarzer Bildschirm erscheint (Bildschirmschoner) eine Taste drücken.
+
+===WLAN-Konfiguration===
 Als WLAN-Adapter verwenden wir einen kleinen USB-Stick TP-LINK TL-WN725N. 
 Wenn der WLAN-Stick gesteckt ist, sollte er nach einem Reboot zu sehen sein:
  pi@wespe:~ $ lsusb
